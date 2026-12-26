@@ -28,10 +28,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: aydinid@outlook.com
 
 - ⚡ Fun fact: She did not know you
-<img width="339" height="178" alt="image" src="https://github.com/user-attachments/assets/67b58bff-da80-4003-93b1-390fd43ff7f7" />
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,java,python,html,css,go,powershell,lua,visualbasic,x86,arm,markdown)](https://github.com/Jurredr/github-widgetbox)
 
 [more from me](https://aydin0118.github.io/)
-
 
 
 
